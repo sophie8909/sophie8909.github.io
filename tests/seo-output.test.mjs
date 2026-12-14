@@ -128,6 +128,10 @@ test('assembled root serves the calculator and keeps the contribution shortcut',
   const html = await readFile(join(distPath, 'index.html'), 'utf8');
   assert.match(html, /<title>[^<]*Sword x Staff Calculator/);
   assert.match(html, /href="\/home\/"/);
+  assert.match(html, /href="#sxstx-material-guide"/);
+  assert.match(html, /id="sxstx-material-guide"/);
+  assert.match(html, /1,200/);
+  assert.equal(countMatches(html, adsenseScriptPattern), 0);
   assert.doesNotMatch(html, /sxstx\.feiyastudio\.com/);
 
   for (const [, asset] of html.matchAll(/(?:src|href)="(\/assets\/[^"]+)"/g)) {
