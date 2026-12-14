@@ -24,7 +24,7 @@ for (const page of ['index.html', 'submit-target-time.html']) {
     const favicon = html.match(/<link rel="icon"[^>]* href="([^"]+)"/)?.[1];
     if (!favicon) throw new Error('The calculator build must include a favicon.');
     html = html.replaceAll('/images/favicon_v1.png', favicon);
-    const studioLink = '<a href="/home/">Feiya Studio</a>';
+    const studioLink = '<a href="/home/">Feiya Studio</a> · <a href="/sxstx-calculator/guide/" lang="zh-Hant">素材計算機使用指南</a>';
     html = html.replace(/<footer\b[^>]*>/, (footer) => `${footer}\n      <p>${studioLink}</p>`);
     if (!html.includes(studioLink)) throw new Error('The calculator build must include a footer.');
   }
