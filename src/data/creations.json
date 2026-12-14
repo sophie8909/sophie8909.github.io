@@ -63,6 +63,15 @@
         },
         "href": "/sxstx-calculator",
         "clickable": true
+      },
+      {
+        "label": {
+          "zh-TW": "素材計算機使用指南",
+          "zh-CN": "素材计算机使用指南",
+          "en": "CALCULATOR GUIDE (ZH)"
+        },
+        "href": "/sxstx-calculator/guide/",
+        "clickable": true
       }
     ]
   },
